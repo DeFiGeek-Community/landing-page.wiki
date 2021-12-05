@@ -18,15 +18,17 @@ TXJPファンドは、DFGCで開発するDappとツールのシード投資家�
 ```
 
 ```
-TXJP token
-Total balance  210,000TXJP Decimal 8.
-The contract address 0x961dd84059505d59f82ce4fb87d3c09bec65301d
+TXJP Token
+Total Supply: 210,000TXJP   Decimals: 8
+TXJP contract address: [0x961dd84059505d59f82ce4fb87d3c09bec65301d](https://etherscan.io/token/0x961dd84059505d59f82ce4fb87d3c09bec65301d)
 (Figure)
 TXJP is a governance token of DiFiGeek Community.
-TXJP found manages assets.
+As a governance token, TXJP is aldo used to recapitalize community funds managed by the community.
 They are seed founders for DFGC's Dapps and tools.
 ```
 - paruさんに小数点の表示について聞いてみる
+- TXJPファンドと実際は呼ばれてない。。
+- 3行目が実はよくわかっていない。コミュニティトレジャリーがDappのトークンをもらってオーナーになるということ？(paru)
 
 ---
 
@@ -46,7 +48,9 @@ TXJPホルダー特典
 ```
 Benefit of TXJP owner
 
-1. Assign token of DFGC's Dapp
+1. A portion of the Dapp tokens developed by the community will be allocated to TXJP holders.
+- The first Dapp to be released is Yamato Protocol, a crypto-backed stable coin. A utility token YMT will be issued with the release of Yamato Protocol, and part of it will be allocated to TXJP holders.
+- (🚩paruここまで)
 2. DFGC's Dapp/tool usage fee and donations move to TXJP found. It's mean that also the target of managing assets.
 3. TXJP is 
 ````
@@ -78,7 +82,10 @@ TXJPユーティリティ拡張計画
 ```
 
 ```
-ここに英文を書く
+TXJP Utility Planning
+- Enhance governance functions
+- Fund management format with DAO
+- 
 ```
 
 ---
@@ -98,5 +105,8 @@ TXJPの入手方法
 ```
 
 ```
-ここに英文を書く
+How to get TXJP?
+- 
+
 ```
+
