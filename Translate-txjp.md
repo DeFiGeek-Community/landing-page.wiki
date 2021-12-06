@@ -48,11 +48,14 @@ TXJPホルダー特典
 ```
 Benefit of TXJP owner
 
-1. A portion of the Dapp tokens developed by the community will be allocated to TXJP holders.
+1. A portion of the new Dapp tokens developed by the community will be allocated to TXJP holders.
 - The first Dapp to be released is Yamato Protocol, a crypto-backed stable coin. A utility token YMT will be issued with the release of Yamato Protocol, and part of it will be allocated to TXJP holders.
-- (🚩paruここまで)
-2. DFGC's Dapp/tool usage fee and donations move to TXJP found. It's mean that also the target of managing assets.
-3. TXJP is 
+- In addition to Yamato Protocol, DFGC is working on a number of other Dapps and tools. We plan to make similar allocations in future releases of the Dapps.
+2. The fees and donations from our Dapps and tools will be added to the TXJP fund.
+3. TXJP represents the voting rights on the management strategy of the community fund.
+- TXJP governors have the ability to vote on important issues such as the investment policy of the community fund.
+（TXJP governors can vote on the direction of the protocol, parameters and funding.の方がいいかな。汎用的で。）
+- For example, the fund will participate in seed investments in DeFi projects. This is a great way to expand into investment areas that individuals cannot participate in.
 ````
 
 ---
@@ -66,7 +69,11 @@ Benefit of TXJP owner
 ```
 
 ```
-ここに英文を書く
+More about fund management
+1. On a quarterly basis, we buy & pool (Balancer LP) TXJP on the open market by using 3% (variable) of the fund capital.
+2. The fund is operated and managed through proposals and votes by TXJP governors.
+
+Community Fund contract address: 0x24Dd242c3c4061b1fCaA5119af608B56afBaEA95 (defigeek.eth)
 ```
 
 ---
@@ -85,7 +92,8 @@ TXJPユーティリティ拡張計画
 TXJP Utility Planning
 - Enhance governance functions
 - Fund management format with DAO
-- 
+- Token Offerings Round 2~3. This would help to increase liquidity and capital, and stabilize the TXJP price.
+- (🚩paruここまで)
 ```
 
 ---
