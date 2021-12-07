@@ -44,7 +44,6 @@ TXJPホルダー特典
     - 例えば、DeFiプロジェクトのシード投資等へ参加します。個人では参加できない投資分野へ露出できます。
 ```
 
-まだ途中
 ```
 Benefit of TXJP owner
 
@@ -58,6 +57,7 @@ Benefit of TXJP owner
 - For example, the fund will participate in seed investments in DeFi projects. This is a great way to expand into investment areas that individuals cannot participate in.
 ````
 
+- 🤔 TXJP owner, TXJP holders, TXJP governors
 ---
 
 ```
@@ -75,6 +75,7 @@ More about fund management
 
 Community Fund contract address: 0x24Dd242c3c4061b1fCaA5119af608B56afBaEA95 (defigeek.eth)
 ```
+✅ Fixed
 
 ---
 
@@ -100,6 +101,8 @@ TXJP Utility Planning
 ```
 
 🚩4,5行目は内容を入れ替えました。
+💭 Listed on sites such as CoinGecko (nekoi7yu)
+
 
 ---
 
@@ -132,3 +135,4 @@ You can also get TXJP in the following open markets.
 TXJP will appear by entering its contract address (0x961dd84059505d59f82ce4fb87d3c09bec65301d) in the token search field.
 ```
 
+- 💭 Paid by Community Treasury based on contribution
