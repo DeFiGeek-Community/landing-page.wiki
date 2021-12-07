@@ -28,7 +28,7 @@ They are seed founders for DFGC's Dapps and tools.
 ```
 - paruさんに小数点の表示について聞いてみる
 - TXJPファンドと実際は呼ばれてない。。
-- 3行目が実はよくわかっていない。コミュニティトレジャリーがDappのトークンをもらってオーナーになるということ？(paru)
+- 🚩3行目が実はよくわかっていない。コミュニティトレジャリーがDappのトークンをもらってオーナーになるということ？(paru)
 
 ---
 
@@ -92,9 +92,14 @@ TXJPユーティリティ拡張計画
 TXJP Utility Planning
 - Enhance governance functions
 - Fund management format with DAO
-- Token Offerings Round 2~3. This would help to increase liquidity and capital, and stabilize the TXJP price.
-- (🚩paruここまで)
+- Donation Events Round 2~3. This would help to increase liquidity and capital, and stabilize the TXJP price.
+- Providing liquidity to multiple DEX (Balancer v2 80:20, Uniswap v3 10%~10000％)
+- Token listings on sites such as CoinGecko
+- To be able to be collateralized with Lending Dapps
+
 ```
+
+🚩4,5行目は内容を入れ替えました。
 
 ---
 
@@ -114,7 +119,16 @@ TXJPの入手方法
 
 ```
 How to get TXJP?
-- 
+- Contribution in DFGC
+    - Will be paid by Community Treasury based on contribution
+    - For more information on how to contribute, see here.
+- Donation Events
 
+You can also get TXJP in the following open markets.
+- Uniswap
+- Balancer
+- 1inchExchange
+
+TXJP will appear by entering its contract address (0x961dd84059505d59f82ce4fb87d3c09bec65301d) in the token search field.
 ```
 
