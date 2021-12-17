@@ -2,7 +2,7 @@
 TXJPはDeFiGeek Communityのガバナンストークンです
 ```
 ```
-TXJP is a governance token of DiFiGeek Community.
+TXJP is the DeFigeek Community native token.
 ```
 
 ---
@@ -22,13 +22,13 @@ TXJP Token
 Total Supply: 210,000TXJP   Decimals: 8
 TXJP contract address: [0x961dd84059505d59f82ce4fb87d3c09bec65301d](https://etherscan.io/token/0x961dd84059505d59f82ce4fb87d3c09bec65301d)
 (Figure)
-TXJP is a governance token of DiFiGeek Community.
-As a governance token, TXJP is aldo used to recapitalize community funds managed by the community.
-They are seed founders for DFGC's Dapps and tools.
+TXJP is the DeFigeek Community native token.
+As a governance token, TXJP is also used to recapitalize community funds managed by the community.
+The TXJP fund is a seed investor that invests in new Dapp and tools developed by DFGC.
 ```
 - paruさんに小数点の表示について聞いてみる
 - TXJPファンドと実際は呼ばれてない。。
-- 🚩3行目が実はよくわかっていない。コミュニティトレジャリーがDappのトークンをもらってオーナーになるということ？(paru)
+- 3行目は、TXJPホルダーがTXJPファンドを通じてDFGCプロダクトに対するシード投資家になると言うこと。(paru)
 
 ---
 
@@ -45,19 +45,20 @@ TXJPホルダー特典
 ```
 
 ```
-Benefit of TXJP owner
+Benefit of TXJP holder
 
 1. A portion of the new Dapp tokens developed by the community will be allocated to TXJP holders.
 - The first Dapp to be released is Yamato Protocol, a crypto-backed stable coin. A utility token YMT will be issued with the release of Yamato Protocol, and part of it will be allocated to TXJP holders.
 - In addition to Yamato Protocol, DFGC is working on a number of other Dapps and tools. We plan to make similar allocations in future releases of the Dapps.
 2. The fees and donations from our Dapps and tools will be added to the TXJP fund.
 3. TXJP represents the voting rights on the management strategy of the community fund.
-- TXJP governors have the ability to vote on important issues such as the investment policy of the community fund.
-（TXJP governors can vote on the direction of the protocol, parameters and funding.の方がいいかな。汎用的で。）
+- TXJP holders have the ability to vote on important issues such as the investment policy of the community fund.
+（TXJP holders can vote on the direction of the protocol, parameters and funding.の方がいいかな。汎用的で。）
 - For example, the fund will participate in seed investments in DeFi projects. This is a great way to expand into investment areas that individuals cannot participate in.
 ````
 
 - 🤔 TXJP owner, TXJP holders, TXJP governors
+- TXJP holders
 ---
 
 ```
@@ -71,7 +72,7 @@ Benefit of TXJP owner
 ```
 More about fund management
 1. On a quarterly basis, we buy & pool (Balancer LP) TXJP on the open market by using 3% (variable) of the fund capital.
-2. The fund is operated and managed through proposals and votes by TXJP governors.
+2. The fund is operated and managed through proposals and votes by TXJP holders.
 
 Community Fund contract address: 0x24Dd242c3c4061b1fCaA5119af608B56afBaEA95 (defigeek.eth)
 ```
@@ -95,14 +96,13 @@ TXJP Utility Planning
 - Fund management format with DAO
 - Donation Events Round 2~3. This would help to increase liquidity and capital, and stabilize the TXJP price.
 - Providing liquidity to multiple DEX (Balancer v2 80:20, Uniswap v3 10%~10000％)
-- Token listings on sites such as CoinGecko
+- Listed on sites such as CoinGecko
 - To be able to be collateralized with Lending Dapps
 
 ```
 
 🚩4,5行目は内容を入れ替えました。
 💭 Listed on sites such as CoinGecko (nekoi7yu)
-
 
 ---
 
@@ -123,7 +123,7 @@ TXJPの入手方法
 ```
 How to get TXJP?
 - Contribution in DFGC
-    - Will be paid by Community Treasury based on contribution
+    - Paid by Community Treasury based on contribution
     - For more information on how to contribute, see here.
 - Donation Events
 
