@@ -48,7 +48,7 @@ TXJPホルダー特典
 Benefit of TXJP holder
 
 1. A portion of the new Dapp tokens developed by the community will be allocated to TXJP holders.
-- The first Dapp to be released is Yamato Protocol, a crypto-backed stable coin. A utility token YMT will be issued with the release of Yamato Protocol, and part of it will be allocated to TXJP holders.
+- The first Dapp to be released is Yamato Protocol, a crypto-backed stablecoin. A utility token YMT will be issued with the release of Yamato Protocol, and part of it will be allocated to TXJP holders.
 - In addition to Yamato Protocol, DFGC is working on a number of other Dapps and tools. We plan to make similar allocations in future releases of the Dapps.
 2. The fees and donations from our Dapps and tools will be added to the TXJP fund.
 3. TXJP represents the voting rights on the management strategy of the community fund.
