@@ -56,9 +56,8 @@ Benefit of TXJP holder
 （TXJP holders can vote on the direction of the protocol, parameters and funding.の方がいいかな。汎用的で。）
 - For example, the fund will participate in seed investments in DeFi projects. This is a great way to expand into investment areas that individuals cannot participate in.
 ````
-
-- 🤔 TXJP owner, TXJP holders, TXJP governors
-- TXJP holders
+✅ Fixed
+- TXJP owner, TXJP holders, TXJP governors -> TXJP holders
 ---
 
 ```
@@ -101,8 +100,8 @@ TXJP Utility Planning
 
 ```
 
+✅ Fixed
 🚩4,5行目は内容を入れ替えました。
-💭 Listed on sites such as CoinGecko (nekoi7yu)
 
 ---
 
@@ -134,5 +133,4 @@ You can also get TXJP in the following open markets.
 
 TXJP will appear by entering its contract address (0x961dd84059505d59f82ce4fb87d3c09bec65301d) in the token search field.
 ```
-
-- 💭 Paid by Community Treasury based on contribution
+✅ Fixed
