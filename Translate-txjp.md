@@ -23,7 +23,7 @@ Total Supply: 210,000TXJP   Decimals: 8
 TXJP contract address: [0x961dd84059505d59f82ce4fb87d3c09bec65301d](https://etherscan.io/token/0x961dd84059505d59f82ce4fb87d3c09bec65301d)
 (Figure)
 TXJP is the DeFigeek Community native token.
-As a governance token, TXJP is also used to recapitalize community funds managed by the community.
+DeFiGeek Community runs own treasury fund and TXJP, the governance token, is used to decide treasury strategies. 
 The TXJP fund is a seed investor that invests in new Dapp and tools developed by DFGC.
 ```
 - paruさんに小数点の表示について聞いてみる
