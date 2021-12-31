@@ -23,7 +23,7 @@ Total Supply: 210,000TXJP   Decimals: 8
 TXJP contract address: [0x961dd84059505d59f82ce4fb87d3c09bec65301d](https://etherscan.io/token/0x961dd84059505d59f82ce4fb87d3c09bec65301d)
 (Figure)
 TXJP is the DeFigeek Community native token.
-DeFiGeek Community runs own treasury fund. We consider treasury strategies and pass a vote using TXJP in necessary.
+DeFiGeek Community runs own treasury fund. We consider treasury strategies and TXJP holders can vote to adopt or reject its strategies using TXJP.
 The TXJP fund is a seed investor that invests in new Dapp and tools developed by DFGC.
 ```
 - paruさんに小数点の表示について聞いてみる
@@ -48,7 +48,7 @@ TXJPホルダー特典
 Benefit of TXJP holder
 
 1. A portion of the new Dapp tokens developed by the community will be allocated to TXJP holders.
-- The our first Dapp is Yamato Protocol what making algorithm of cryptocurrency-backed stablecoin. This utility token is YMT.  Part of it allocated to TXJP holders.
+- The our first Dapp is Yamato Protocol that allows users to generate cryptocurrency-backed stablecoin. This utility token is YMT. Part of it will be allocated to TXJP holders.
 - Our idea is not only one. We have various ideas about Dapps and tools in addition. Those utility tokens are also same scheme as Yamato protocol in planning.
 2. The fees and donations from our Dapps and tools will be added to the TXJP fund.
 3. TXJP represents the voting rights on the management strategy of the community fund.
