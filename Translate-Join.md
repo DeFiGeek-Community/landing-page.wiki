@@ -6,8 +6,12 @@ DeFi Dapp開発と成功には多様なスキルと人材が必要です。オ�
 
 EN
 ```
-
+Join
+What is need to success DeFi Dapp? We need members who diverse skills and talent. Would you like to get involved in DeFi Dapp development?
 ```
+
+- ニュアンスが難しいので問いかけるようにしてしまった。もっと良い表現ができれば誰か置き換えてほしいです。
+- 開発に関わってみたくない？という表現にしてみました。developmentというのがどうしてもソースコードを想像させる気がします。この単語は落としてもいいのかなーとも感じます。
 
 JA
 ```
@@ -17,8 +21,11 @@ DeFiGeek Communityでは様々な分野でのコントリビュータを求め�
 
 EN
 ```
-
+The DeFiGeek Community wants contributors in many areas. For examples.
 ```
+
+- 様々な・多様な分野　って英語でなんて表現したらいいのだろう？
+- これだけに限らない　もニュアンスを適当に表現できないので、純粋に、以下は例です　とした。例だからそれだけに限らない。
 
 JA
 ```
@@ -34,6 +41,12 @@ Cypressなどを用いたE2Eテスト
 
 EN
 ```
+Developer team
+
+- Smart contract (solidity)
+- Web3 front end
+- E2E test with like Cypress
+- Web page on on-chain DAO
 
 ```
 
@@ -48,6 +61,11 @@ Webデザイン
 
 EN
 ```
+Design team
+
+- Web design
+- Illustrator
+- Making infographic
 
 ```
 
@@ -63,6 +81,11 @@ JA
 
 EN
 ```
+PR team
+
+- Making web site
+- Writing guide book and articles
+- Translate
 
 ```
 
@@ -76,7 +99,10 @@ JA
 
 EN
 ```
+Finance team
 
+- Review monthly finance report
+- Treasury management 
 ```
 
 JA
@@ -86,5 +112,6 @@ JA
 
 EN
 ```
+We call action items what improve and success "tasks". Members are expected to handle tasks and suggest new tasks.
 
 ```
