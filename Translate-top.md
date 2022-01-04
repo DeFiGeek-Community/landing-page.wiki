@@ -49,7 +49,7 @@ DFGC aims to be a DAO (Decentralized Autonomous Organization). To seek a non-hie
 - There has been no bureaucracy or hierarchy of authority. No permanent role has assigned to individuals. Any  community members is welcome to raise your hand to take over the task or propose new ideas to run new initiatives, subject to pass by community voting. 2文目の直訳感に違和感あったので全面的に変えてみました(take3315)
 
 - これは難しい。。。。DFGC aims to be a DAO(Decentralized Autonomous Organization) and the community are non-hierarchical and sustainable. We respect individual positiveness and leadership.　Every member can propose the idea, raise their hands and share our tasks within members to contribute the community. To prevent concentrating power, we decide community direction and consensus with voting by all member.
-個人の積極性やリーダーシップを尊重。客員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。　　という感じにしました。(Eki)
+個人の積極性やリーダーシップを尊重。各員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。　　という感じにしました。(Eki)
 
 ---
 
