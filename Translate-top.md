@@ -7,6 +7,8 @@ DeFiGeek Community (DFGC) is a decentralized community that develops DeFi Dapps 
 ```
 - decentralized community まで述べるならDAOという単語を使っちゃったほうがいい？OSSな人としてはコミュニティといえばまぁオープンだし、それは基本的に分散しているのが当然。オープンコミュニティを界隈用語で言うと分散コミュニティということであれば違和感なしです。(夕菜)
 
+- contribute to the development of や contribute to the advancement of Web3としたほうが良い。contribute to web3.0は日本語的と感じる (take3315)
+
 ---
 
 ```
@@ -23,7 +25,7 @@ DFGC is working on and envisioning a number of Dapps. The first Dapp is the Yama
 - a number of -> several ぐらいが良いかも？私は何も考えずに some を使っちゃう人ですが。いや、これも好みですかね。
 - TXJPの方で「The our first Dapp is Yamato Protocol that allows users to generate cryptocurrency-backed stablecoin.」という表現を使っているけど、トップページで文字数は少なくいきたいところだから統一性にこだわりすぎないのが良さそう。
   - そう考えると、やっぱり a number of を置き換えるのは大事そうだ。
-
+- some < several < manyなので、someで良い。過去から継続し今後も開発するという事を表現するならDFGC has been building some Dapps. が良い。(take3315)
 ---
 
 ```
@@ -40,6 +42,7 @@ DFGC aims to be a DAO (Decentralized Autonomous Organization). To seek a non-hie
 
 - the sharing of roles のニュアンスが分からず。division of で役割分担というニュアンスになるらしい。
 - the initiative and leadership of each : of eachは各メンバーの直訳っぽい。削って良さそうですね。
+- There has been no bureaucracy or hierarchy of authority. No permanent role has assigned to individuals. Any  community members is welcome to raise your hand to take over the task or propose new ideas to run new initiatives, subject to pass by community voting. 2文目の直訳感に違和感あったので全面的に変えてみました(take3315)
 ---
 
 ```
@@ -53,6 +56,8 @@ DFGC is not just a community for developers. We want to be a gathering for DeFie
 ```
 
 - ウェルカムメンバーを2番目に入れて、We want to be は3番目にとひっくり返すと良さそう。開発者だけじゃなくて関心がある人もウエルカム、because we want to だと自然になると思いました。
+- DFGC is not a community just for developers. justの位置はこれのほうが良い。(take3315)
+- This is an open community for DeFiers and we welcome anyone who is interested in DeFi to join here and learn from others. 後半に違和感があったので提案。(take3315)
 
 ---
 
