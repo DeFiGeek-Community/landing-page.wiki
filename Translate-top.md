@@ -49,7 +49,7 @@ DFGC aims to be a DAO (Decentralized Autonomous Organization). To seek a non-hie
 - There has been no bureaucracy or hierarchy of authority. No permanent role has assigned to individuals. Any  community members is welcome to raise your hand to take over the task or propose new ideas to run new initiatives, subject to pass by community voting. 2文目の直訳感に違和感あったので全面的に変えてみました(take3315)
 
 - これは難しい。。。。DFGC aims to be a DAO(Decentralized Autonomous Organization) and the community are non-hierarchical and sustainable. We respect individual positiveness and leadership.　Every member can propose the idea, raise their hands and share our tasks within members to contribute the community. To prevent concentrating power, we decide community direction and consensus with voting by all member.
-- 個人の積極性やリーダーシップを尊重。客員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。　　という感じにしました。(Eki)
+個人の積極性やリーダーシップを尊重。客員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。　　という感じにしました。(Eki)
 
 ---
 
@@ -68,7 +68,7 @@ DFGC is not just a community for developers. We want to be a gathering for DeFie
 - This is an open community for DeFiers and we welcome anyone who is interested in DeFi to join here and learn from others. 後半に違和感があったので提案。(take3315)
 
 - DFGC is not the community only for developers. We also　gather collect information and educate for growing participants of DeFi or Web3.
-- 正しい知識を集めたり、DeFiやWeb3の参加者を増やすための教育もしている。(Eki)
+正しい知識を集めたり、DeFiやWeb3の参加者を増やすための教育もしている。(Eki)
 ---
 
 ```
@@ -85,4 +85,4 @@ Join the team! The DeFiGeek Community is looking for engineers who are intereste
 - engineers は避けて developer で統一することにしましょう。 
 
 - Join our team! We are looking forward working with you are interested in Web3 or wants to contribute developing for DeFi Dapps.
-- join our team がいいと思います。なんか主体性が出る気がする。開発だけのコミュニティではないとしてたので、エンジニアとかデベロッパ以外も対象だよ という感じにしました。(Eki)
+join our team がいいと思います。なんか主体性が出る気がする。開発だけのコミュニティではないとしてたので、エンジニアとかデベロッパ以外も対象だよ という感じにしました。(Eki)
