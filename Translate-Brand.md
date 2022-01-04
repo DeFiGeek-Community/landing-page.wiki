@@ -7,6 +7,8 @@ JA
 
 EN
 ```
+Brand assets
+Brand color
 
 ```
 
@@ -19,7 +21,7 @@ JA
 EN
 ```
 Mekia Kit
-
+You can get logo, banners and icons.
 ```
 
 JA
@@ -35,6 +37,7 @@ EN
 ```
 
 ```
+- 誰か他のサイトを参考に持ってきてほしいです
 
 JA
 ```
@@ -43,6 +46,6 @@ JA
 
 EN
 ```
-
+If you have some questions, Please contact us on Discord.
 ```
 
