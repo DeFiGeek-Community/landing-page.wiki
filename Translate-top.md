@@ -9,6 +9,7 @@ DeFiGeek Community (DFGC) is a decentralized community that develops DeFi Dapps 
 
 - contribute to the development of や contribute to the advancement of Web3としたほうが良い。contribute to web3.0は日本語的と感じる (take3315)
 
+- DAO自体まだまだ発展途上だと思うので、DAOを名乗ってもいいと思います。外から見て、かなりしっかりしてると思ってます。一般企業勤めの自分はオープンコミュニティとdecentrizedは別だと感じます。オープン＆フェア的なオープンで風通しがいいようなニュアンスで捉えれてました。DeFiGeek is a ....DeFi Dapps and tools to advance Web3.はどうですか？contributeより前進させる雰囲気出ると思います。(Eki)
 ---
 
 ```
@@ -26,6 +27,9 @@ DFGC is working on and envisioning a number of Dapps. The first Dapp is the Yama
 - TXJPの方で「The our first Dapp is Yamato Protocol that allows users to generate cryptocurrency-backed stablecoin.」という表現を使っているけど、トップページで文字数は少なくいきたいところだから統一性にこだわりすぎないのが良さそう。
   - そう考えると、やっぱり a number of を置き換えるのは大事そうだ。
 - some < several < manyなので、someで良い。過去から継続し今後も開発するという事を表現するならDFGC has been building some Dapps. が良い。(take3315)
+
+- "複数"は"various"がいいと思います。severalは数が複数という感じがします。 DFGC is developing various Dapps.(Eki) 
+
 ---
 
 ```
@@ -43,6 +47,14 @@ DFGC aims to be a DAO (Decentralized Autonomous Organization). To seek a non-hie
 - the sharing of roles のニュアンスが分からず。division of で役割分担というニュアンスになるらしい。
 - the initiative and leadership of each : of eachは各メンバーの直訳っぽい。削って良さそうですね。
 - There has been no bureaucracy or hierarchy of authority. No permanent role has assigned to individuals. Any  community members is welcome to raise your hand to take over the task or propose new ideas to run new initiatives, subject to pass by community voting. 2文目の直訳感に違和感あったので全面的に変えてみました(take3315)
+
+- これは難しい。。。。
+- DFGC aims to be a DAO(Decentralized Autonomous Organization) and the community are non-hierarchical and sustainable. 
+- We respect individual positiveness and leadership.　Every member can propose the idea, raise their hands and share our tasks within members to contribute the community. 
+- To prevent concentrating power, we decide community direction and consensus with voting by all member.
+- 個人の積極性やリーダーシップを尊重。客員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。
+- 権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。(Eki)
+
 ---
 
 ```
@@ -59,6 +71,8 @@ DFGC is not just a community for developers. We want to be a gathering for DeFie
 - DFGC is not a community just for developers. justの位置はこれのほうが良い。(take3315)
 - This is an open community for DeFiers and we welcome anyone who is interested in DeFi to join here and learn from others. 後半に違和感があったので提案。(take3315)
 
+- DFGC is not the community only for developers. We also　gather collect information and educate for growing participants of DeFi or Web3.
+- 正しい知識を集めたり、DeFiやWeb3の参加者を増やすための教育もしている。(Eki)
 ---
 
 ```
@@ -73,3 +87,7 @@ Join the team! The DeFiGeek Community is looking for engineers who are intereste
 
 - Join our team の方がいいのかな。自信がない。このままでも良い。
 - engineers は避けて developer で統一することにしましょう。 
+
+- Join our team! We are looking forward working with you are interested in Web3 or wants to contribute developing for DeFi Dapps.
+- join our team がいいと思います。なんか主体性が出る気がする。
+- 開発だけのコミュニティではないとしてたので、エンジニアとかデベロッパ以外も対象だよ という感じにしました。(Eki)
