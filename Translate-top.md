@@ -9,7 +9,7 @@ DeFiGeek Community (DFGC) is a decentralized community that develops DeFi Dapps 
 
 - contribute to the development of や contribute to the advancement of Web3としたほうが良い。contribute to web3.0は日本語的と感じる (take3315)
 
-- DAO自体まだまだ発展途上だと思うので、DAOを名乗ってもいいと思います。外から見て、かなりしっかりしてると思ってます。一般企業勤めの自分はオープンコミュニティとdecentrizedは別だと感じます。オープン＆フェア的なオープンで風通しがいいようなニュアンスで捉えれてました。DeFiGeek is a ....DeFi Dapps and tools to advance Web3.はどうですか？contributeより前進させる雰囲気出ると思います。(Eki)
+- DAO自体まだまだ発展途上だと思うので、DAOを名乗ってもいいと思います。外から見て、かなりしっかりしてると思ってます。DeFiGeek is a ....DeFi Dapps and tools to advance Web3.はどうですか？contributeより前進させる雰囲気出ると思います。(Eki)
 ---
 
 ```
