@@ -1,3 +1,6 @@
+👉ステージングサイトで清書。 https://dfgc-staging.netlify.app/en/join/
+
+
 JA
 ```
 参加する
