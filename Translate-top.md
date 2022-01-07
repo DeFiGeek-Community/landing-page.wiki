@@ -1,3 +1,5 @@
+👉ステージングサイトで清書。
+
 ```
 DeFiGeek Community (DFGC)とは、Web3時代に資するDeFi Dappとミドルウェアを開発するオープンコミュニティです。
 ```
@@ -10,6 +12,8 @@ DeFiGeek Community (DFGC) is a decentralized community that develops DeFi Dapps 
 - contribute to the development of や contribute to the advancement of Web3としたほうが良い。contribute to web3.0は日本語的と感じる (take3315)
 
 - DAO自体まだまだ発展途上だと思うので、DAOを名乗ってもいいと思います。外から見て、かなりしっかりしてると思ってます。DeFiGeek is a ....DeFi Dapps and tools to advance Web3.はどうですか？contributeより前進させる雰囲気出ると思います。(Eki)
+
+- a decentralized communityはDAOの表現なのでそのままで、後半は前進感のある方でcontribute to the advancement of Web3にしました。 (paru)
 ---
 
 ```
@@ -29,6 +33,8 @@ DFGC is working on and envisioning a number of Dapps. The first Dapp is the Yama
 - some < several < manyなので、someで良い。過去から継続し今後も開発するという事を表現するならDFGC has been building some Dapps. が良い。(take3315)
 
 - "複数"は"various"がいいと思います。severalは数が複数という感じがします。 DFGC is developing various Dapps.(Eki) 
+
+- variousにします。 (paru)
 
 ---
 
@@ -51,6 +57,7 @@ DFGC aims to be a DAO (Decentralized Autonomous Organization). To seek a non-hie
 - これは難しい。。。。DFGC aims to be a DAO(Decentralized Autonomous Organization) and the community are non-hierarchical and sustainable. We respect individual positiveness and leadership.　Every member can propose the idea, raise their hands and share our tasks within members to contribute the community. To prevent concentrating power, we decide community direction and consensus with voting by all member.
 個人の積極性やリーダーシップを尊重。各員がコミュニティーに貢献するためにアイデアを提案できて、手を挙げ、タスクをメンバーで共有。権力の集中を防ぐために、コミュニティの方向性、コンセンサスを投票で決める。　　という感じにしました。(Eki)
 
+- takeさん案で書き換えました。take overが入るとしっくりきますね。 (paru)
 ---
 
 ```
@@ -69,6 +76,9 @@ DFGC is not just a community for developers. We want to be a gathering for DeFie
 
 - DFGC is not the community only for developers. We also　gather collect information and educate for growing participants of DeFi or Web3.
 正しい知識を集めたり、DeFiやWeb3の参加者を増やすための教育もしている。(Eki)
+
+- takeさんの文章ベースで変更しました。教育はEducatorが（いまは）いないので自分で学ぶほうで。 (paru)
+
 ---
 
 ```
@@ -86,3 +96,5 @@ Join the team! The DeFiGeek Community is looking for engineers who are intereste
 
 - Join our team! We are looking forward working with you are interested in Web3 or wants to contribute developing for DeFi Dapps.
 join our team がいいと思います。なんか主体性が出る気がする。開発だけのコミュニティではないとしてたので、エンジニアとかデベロッパ以外も対象だよ という感じにしました。(Eki)
+
+- Join our team 根強いですね。変更しました。(paru)
