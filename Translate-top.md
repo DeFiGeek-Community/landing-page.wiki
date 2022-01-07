@@ -1,4 +1,5 @@
-👉ステージングサイトで清書。
+👉ステージングサイトで清書。 https://dfgc-staging.netlify.app/en/
+
 
 ```
 DeFiGeek Community (DFGC)とは、Web3時代に資するDeFi Dappとミドルウェアを開発するオープンコミュニティです。
