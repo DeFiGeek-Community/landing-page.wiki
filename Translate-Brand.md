@@ -1,3 +1,5 @@
+👉ステージングサイトで清書。 https://dfgc-staging.netlify.app/en/brand/
+
 JA
 ```
 ブランドアセット
