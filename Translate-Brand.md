@@ -37,9 +37,13 @@ JA
 
 EN
 ```
-
+NOTICE
+Do not change ratio, color, font and any changes about materials.
+All rights reserved. You may not copy, changing, distribute without permission.
+We have all copyright in this site contents, expect that special notice.
+If you have any questions, Please contact us on Discord.
 ```
-- 誰か他のサイトを参考に持ってきてほしいです
+- とりあえず書いてみた。
 
 JA
 ```
