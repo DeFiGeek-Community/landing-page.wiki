@@ -23,7 +23,7 @@ JA
 EN
 ```
 Mekia Kit
-You can get logo, banners and icons.
+You can get logos, banners and icons.
 ```
 
 JA
@@ -44,6 +44,11 @@ We have all copyright in this site contents, expect that special notice.
 If you have any questions, Please contact us on Discord.
 ```
 - とりあえず書いてみた。
+- 大体一緒だけど書きました。(paru)
+- You may not alter our logos or icons in any manner, including changing the proportion, color, font, or adding or removing any element(s) to or from the logos and icons.
+- The entire content of this website are owned by our community unless otherwise noted.
+- Do not copy, alter ,edit, reproduce or redistribute the content of this site without permission.
+- Please contact us via Discord about these guidelines.
 
 JA
 ```
