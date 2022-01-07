@@ -9,7 +9,7 @@ EN
 ```
 Brand assets
 Brand color
-
+KURENAI, BENI　#C41A41
 ```
 
 JA
@@ -49,3 +49,4 @@ EN
 If you have some questions, Please contact us on Discord.
 ```
 
+- **Have Questions? Feel free to ask us via Discord.** ノリだけ。上記でも全然いい。someはany。(paru)
