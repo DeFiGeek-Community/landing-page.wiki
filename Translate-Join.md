@@ -118,4 +118,4 @@ EN
 We define "task" as items we need to improve for growing our community. Every member can propose propose the task and raise hands to commit proposed tasks. Also, every one are expected to propose task for the community.
 
 ```
-- We define "task" as items we need to improve for growing our community. Every member can propose propose the task and raise hands to commit proposed tasks. Also, every one are expected to propose task for the community. はどうでしょうか？　提案できるし、することも期待されてるという表現にしたかったのですが、難しい。。。(Eki) -> こちらに差し換えました。
+- We define "task" as items we need to improve for growing our community. Every member can propose propose the task and raise hands to commit proposed tasks. Also, every one are expected to propose task for the community. はどうでしょうか？　提案できるし、することも期待されてるという表現にしたかったのですが、難しい。。。(Eki) -> こちらに差し換えました。->2文目が"propose"がダブってました。申し訳ないですが、修正願います。(Eki) 
