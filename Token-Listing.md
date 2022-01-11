@@ -12,7 +12,7 @@
 
 DeFiGeek Community (DFGC) is a decentralized community that develops DeFi Dapps and tools. We are developing several DeFi Dapps releases, including crypto-backed stablecoins, lending protocols, and more. TXJP is an ERC20 token that powers the DFGC ecosystem and has a claim on a share of some allocations from DFGC products.
 
-TXJP is the native utility token that is used for:
+TXJP is the native token that is used for:
 
 * Represents the allocation ratio of Dapp tokens to be released by DFGC.
 * Used to recapitalize community funds managed by the community.
@@ -22,11 +22,11 @@ TXJP is the native utility token that is used for:
 
 There is a maximum supply of 210,000 TXJP — at the time of writing, there was a circulating supply of about 🚩100,000. 
 
-Seed round of public sales of TXJP tokens were held on July 2021 and January 2017.
+Seed round of public sales of TXJP tokens were held on July 2021 with 2nd-4th rounds planned in the near future.
 
 🚩Team, Initial Investor, contributorへの配布を書く。no investor
 
-Overall, about 🚩xx% of TXJP’s total supply went to the project’s initial contributors, with the remaining 84% being split among investors.
+Overall, about 🚩xx% of TXJP’s total supply went to the project’s initial contributors, with the remaining 🚩xx% being split among investors.
 
 ### Who Are the Founders of TXJP?
 
@@ -51,6 +51,7 @@ Development: 0xMotoko, 0xTeaTwo, ai, TypingMonkey🚩何名かいたような。
 Community Moderator: Yuna, Fortune
 PR: NAR, paru
 Design: HAU
+Finance: crytakepto
 
 Community driven, not backed by investors.
 ```
