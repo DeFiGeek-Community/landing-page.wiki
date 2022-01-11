@@ -15,6 +15,10 @@ What is need to success DeFi Dapp? We need members who diverse skills and talent
 
 - ニュアンスが難しいので問いかけるようにしてしまった。もっと良い表現ができれば誰か置き換えてほしいです。
 - 開発に関わってみたくない？という表現にしてみました。developmentというのがどうしてもソースコードを想像させる気がします。この単語は落としてもいいのかなーとも感じます。
+- こんな表現もいいと思います。(paru)
+- Whether you are a developer or not, you can contribute to DFGC.
+- There are many ways that you can contribute your ideas and talents to our successful development.
+- We are always open to new suggestions or better ways of doing things.
 
 JA
 ```
@@ -29,6 +33,8 @@ The DeFiGeek Community wants contributors in many areas. For examples.
 
 - 様々な・多様な分野　って英語でなんて表現したらいいのだろう？
 - これだけに限らない　もニュアンスを適当に表現できないので、純粋に、以下は例です　とした。例だからそれだけに限らない。
+- シンプルにvarious fieldsで。includingでそれ以外も匂わすとか。(paru)
+- The DeFiGeek Community is looking for contributors in a various fields. Including:
 
 JA
 ```
