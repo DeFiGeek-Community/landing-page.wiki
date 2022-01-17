@@ -6,6 +6,9 @@ TXJPはDeFiGeek Communityのガバナンストークンです
 ```
 ```
 TXJP is the DeFiGeek Community native token.
+
+- 意味は変わらないですが、この語順はどうでしょうか？(Xia)
+- TXJP is the native token of DeFiGeek Community.
 ```
 
 ---
