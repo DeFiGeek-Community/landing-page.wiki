@@ -19,8 +19,8 @@ What is need to success DeFi Dapp? We need members who diverse skills and talent
 - Whether you are a developer or not, you can contribute to DFGC.
 - There are many ways that you can contribute your ideas and talents to our successful development.
 - We are always open to new suggestions or better ways of doing things.
-− もうちょっと情熱を出したいと思って、このような感じはどうでしょうか？(Xia)
-− In DFGC, we know the importance of diverse skills and talents for developing successful Dapps. So we are always looking for exceptional, visionary and enthusiastic people to join our community. Jump into Defi world with us!
+- もうちょっと情熱を出したいと思って、このような感じはどうでしょうか？(Xia)
+- In DFGC, we know the importance of diverse skills and talents for developing successful Dapps. So we are always looking for exceptional, visionary and enthusiastic people to join our community. Jump into Defi world with us!
 
 JA
 ```
