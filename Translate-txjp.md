@@ -36,6 +36,9 @@ The TXJP fund is a seed investor that invests in new Dapp and tools developed by
 - TXJPファンドと実際は呼ばれてない。。
 - 3行目は、TXJPホルダーがTXJPファンドを通じてDFGCプロダクトに対するシード投資家になると言うこと。(paru)
 
+- コミュニティの名前を略称にして、追加の説明を加えました。正しいでしょうか？(Xia)
+- TXJP token is also the governance token of DeFiGeek Community (DFGC).
+- DFGC runs its own treasury fund using the name ‘ TXJP Fund ’. The TXJP Fund is a seed investor that invests in new Dapps and tools developed by DFGC. Also every TXJP holder can vote to adopt or reject the proposal come up by the community.
 ---
 
 ```
