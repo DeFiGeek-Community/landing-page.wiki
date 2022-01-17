@@ -35,6 +35,7 @@ JP
 EN
 ```
 Our second project’s name is ‘ Yorozu ’ . It is a P2Pool Lending Dapp. 
+```
 
 JP
 ```
