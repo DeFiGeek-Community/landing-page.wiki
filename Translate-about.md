@@ -20,7 +20,7 @@ JP
 ```
 EN
 ```
-DFGC is not a community only for developers. We want to grow the community as a wonderful place for every DeFier to share their thoughts, and we also welcome anyone who is interested in DeFi.
+DFGC is not a community only for developers. We welcome anyone who is interested in DeFi, and want to create an open community for every DeFier to share their thoughts and learn from each other.
 ```
 
 - トップページからコピペ。(paru)
