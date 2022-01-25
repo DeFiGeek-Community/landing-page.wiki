@@ -7,7 +7,7 @@ DeFiGeek Community(DFGC)とは、2021年2月に発足したWeb3時代に資す�
 ```
 EN
 ```
-DeFiGeek Community(DFGC) is an open community which launched in February 2021. Our purpose is to develop DeFi Dapp and middleware that contributes to Web3.
+DeFiGeek Community (DFGC), launched in February 2021, is a decentralized community that develops DeFi Dapps and tools that contribute to Web3.
 ```
 
 - トップページからコピペして、launched in February 2021を追加。(paru)
@@ -34,8 +34,8 @@ JP
 ```
 EN
 ```
-Our first project’s name is ‘ Yamato Protocol ’. It is a crypto asset-backed stablecoin generation Dapp which is pegged to Japanese Yen. 
-Our second project’s name is ‘ Yorozu ’ . It is a P2Pool Lending Dapp. 
+Our first Dapp is ‘ Yamato Protocol ’. It is a crypto-backed stablecoin which is pegged to Japanese Yen. 
+Our second Dapp is ‘ Yorozu ’ . It is a P2Pool Lending Dapp. 
 ```
 
 - トップページからコピペ。(paru)
@@ -48,7 +48,7 @@ JP
 ```
 EN
 ```
-Besides the Dapps mentioned above, We also plan to develop a token handling extension tool and NFT platform.
+Besides the Dapps mentioned above, We also plan to develop a NFT platform and web3 tools to extend the token utility.
 ```
 
 - [これに限らず、トークン取り回しの拡張ツールやNFTプラットフォームの構想が行われています。]の英訳の”We also plan to develop a token handling extension tool and NFT platform."のhandling extension toolが伝わらない気がします。自分もトークン取り回しの拡張ツールがどんなものかわかってないですが、、、、。
@@ -84,7 +84,7 @@ JP
 ```
 EN
 ```
-At the time of the set up. It was built as a community for supporters who are developing crypto projects to gather, communicate and share thoughts of the crypto market. 
+At the time of its launch, it was a community for supporters of new crypto projects to gather, communicate and share thoughts of the crypto market. 
 ```
 
 - ピリオドをコンマに。`At the time of its launch, it was a community` (paru)
@@ -127,7 +127,7 @@ JP
 ```
 EN
 ```
-To achieve the characteristics of a flat and sustainable organization, we are making efforts to increase the fluidity within the allocation of roles to avoid authority. We welcome all members to demonstrate initiative and leadership.
+To become a flat and sustainable organization, we are making efforts to increase the fluidity within the allocation of roles to avoid authority. We welcome all members to demonstrate initiative and leadership.
 ```
 
 - the characteristics of を削除でいいかも。(paru)
@@ -139,7 +139,7 @@ JP
 ```
 EN
 ```
-In order to achieve our goals, we are not only working on Dapp development, but also on the clarification of standards, discipline, guidelines, values and objectives. We aim to be the most active and valuable community in Japanese-speaking communities, which focuses on the development of Web3 middleware and tools.
+In order to achieve our goals, we are not only working on Dapp development, but also on establishing a code of conduct and guidelines to clarify discipline, values and objectives. We aim to be the most active and valuable community in Japanese-speaking communities, which focuses on the development of Web3 middleware and tools.
 ```
 
 - the clarification 以降を、establishment a code of conduct and guidelines to clarify discipline, values and objectives.に。 (paru)
@@ -153,9 +153,9 @@ Web3時代実現に必要であろうプロダクトについて経験豊富な�
 ```
 EN
 ```
-Projects Development
-DFGC does not only deal with a single project or solution like many other communities.
-With our experienced members, we are always exploring products and developing projects, which will be necessary for the realization of Web3.
+Development Project
+DFGC is not only commit to a single project or solution like many other communities.
+With our experienced members, we are always exploring and developing multi-projects, which will be necessary to realize web3.
 ```
 
 - Development Projects　プロジェクト開発ではなく開発プロジェクト。
@@ -172,8 +172,8 @@ DFGC最初のDappでテストネットローンチに向けて開発中
 EN
 ```
 - Yamato Protocol
- - crypto asset-backed stablecoin generation Dapp which is pegged to Japanese Yen
- - DFGC first Dapp in development for test net launch
+ - crypto-backed stablecoin which is pegged to Japanese Yen
+ - DFGC first Dapp in development for testnet launch
 ```
 
 - 冒頭の文章と揃える。a crypto-backed stablecoin pegged to the JPY.
