@@ -1,6 +1,6 @@
 # ✨CoinGecko✨
 Token Name *
-`TenX Community JAPAN (TXJP)`
+`TenX Community JAPAN`
 
 Exchanges where Token is Listed *
 `https://info.uniswap.org/#/tokens/0x961dd84059505d59f82ce4fb87d3c09bec65301d`
@@ -18,50 +18,57 @@ Contract Address *
 `https://etherscan.io/token/0x961dd84059505d59f82ce4fb87d3c09bec65301d`
 
 Description *
-`(DFGC is) A DAO that powers the progress of Web3 by building DeFi Dapps and tools.`
+`CMCと同じ`
 
 Total Supply *
 `165,800`
 
 Max Supply *
-`210000`
+`210,000`
 
 Circulating Supply Application
-🚩
+`🚩ゲッコーにメール送付`
 
 Github / Gitlab / Bitbucket Repository
-https://github.com/DeFiGeek-Community
+`https://github.com/DeFiGeek-Community`
 
 Twitter
-https://twitter.com/defigeekjapan
+`https://twitter.com/defigeekjapan`
 
 Discord
-https://discord.gg/FQYXqVBEnh
+`https://discord.gg/FQYXqVBEnh`
+
+Subreddit
+`https://www.reddit.com/r/defigeek/`
 
 Token Logo (Upload Link)
-https://defigeek.xyz/images/txjp_logo200.png
+`https://defigeek.xyz/images/txjp_logo200.png`
 
-———————
+```
+The following is a description of how the total supply is calculated, based on the fact that all 210,000 TXJP have already been minted, minus the quantity not yet supplied to the market.
 
-1	Circulating Supply =  # of coins that are circulating in the market and in the general public's hands.
-2	Total Supply = # of coins in existence right now (minus any coins that have been verifiably burned.
-3	"Max Supply = maximum # of coins that will ever exist in the lifetime of the cryptocurrency.
-"
-4	"API endpoint that displays ONLY 'Total Supply' as a numerical value (e.g. http://chainz.cryptoid.info/grs/api.dws?q=totalcoins)
-Total Supply = # of coins in existence right now (minus any coins that have been verifiably burned)."
-5	Explorer Link - Insert URL
-6	Richlist link - Insert URL
+## MAX Total Supply: 210,000
+Distributed:
+	⁃ 115,000: Provided to Liquidity Pool
+	⁃ 3,600: Founders
+	⁃ 3,600: Development Team
+	⁃ 7615.45: Early Supporters
+	⁃ 35,972.58: Donation Event Seed Round
+Not Distributed:
+	⁃ 18,000: Round 2 *
+	⁃ 9,000: Round 3 *
+	⁃ 4,500: Round 4 *
+	⁃ 12711.97: Community Treasury **
 
-A	"Insert Top 20 hyperlinked addresses from the rich list
-Insert 1 new row per address"
-B	"Insert ALL hyperlinked addresses that fall under the following classification and (ii) label them appropriately
-Insert 1 new row per address
-Do not insert duplicate addresses.
+* Will be sent to the auction contract address at the event to be locked and distributed.
+** Reserved for community operations. Distributed monthly from this as a contribution payment.
 
--Team/developer controlled assets
-- Privately allocated assets (This includes both locked and unlocked)
-- Assets allocated for future use/distribution (e.g. marketing, development purposes, bounty programs etc)"
+Calculation
+210,000 - (18,000 + 9,000 + 4,500 + 12711.97) = 165788.03
 
+For TXJP allocation, please refer to
+https://defigeek.xyz/txjp/
+```
 
 # ✨CMC✨
 - あなたのメールアドレス `paru@ethmail.cc`
